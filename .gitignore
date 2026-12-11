@@ -1,0 +1,8 @@
+# ワールド実体と配布用 ZIP は GitHub Releases で管理するため除外
+worlds/
+dist/
+
+# OS / 一時ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
