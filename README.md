@@ -10,13 +10,13 @@ AstralRecord 開発メンバー向けのワールド配布リポジトリです�
 各リンクをクリックすると、最新リリースの ZIP ファイルが直接ダウンロードされます。  
 過去バージョンや更新履歴は [Releases ページ](https://github.com/maaasu/AstralRecord-World/releases) を参照してください。
 
-| ワールド名 | ダウンロード |
-|---|---|
-| `arneria_island` | [arneria_island.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/arneria_island.zip) |
-| `eriva_supercontinent` | [eriva_supercontinent.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/eriva_supercontinent.zip) |
-| `server_record` | [server_record.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/server_record.zip) |
-| `starlit_nox` | [starlit_nox.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/starlit_nox.zip) |
-| `verdia` | [verdia.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/verdia.zip) |
+| 日本語名 | ワールド名 | ダウンロード |
+|---|---|---|
+| アルネリア始まりの島 | `arneria_island` | [arneria_island.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/arneria_island.zip) |
+| エリヴァ超大陸 | `eriva_supercontinent` | [eriva_supercontinent.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/eriva_supercontinent.zip) |
+| サーバーレコード | `server_record` | [server_record.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/server_record.zip) |
+| 星影の街ノクス | `starlit_nox` | [starlit_nox.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/starlit_nox.zip) |
+| 豊穣の大地ヴェルディア | `verdia` | [verdia.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/verdia.zip) |
 
 ### 導入手順
 
@@ -52,7 +52,7 @@ AstralRecord 開発メンバー向けのワールド配布リポジトリです�
 1. GitHub の [Releases → Draft a new release](https://github.com/maaasu/AstralRecord-World/releases/new) を開きます。
 2. **Choose a tag** に新しいバージョンタグを入力して作成します（例: `v2026.12.11`）。
 3. **Release title**（例: `Worlds v2026.12.11`）と更新内容を入力します。
-4. 画面下部の **Attach binaries** に、`dist/` 内の全 `.zip` ファイルをドラッグ＆ドロップします。
+4. 説明欄の**さらに下**にある **Attach binaries by dropping them here or selecting them.** 欄に、`dist/` 内の全 `.zip` ファイルをドラッグ＆ドロップします（※説明欄にドロップすると 25 MB 制限エラーになるため注意）。
    - **重要**: `releases/latest/download/...` のリンクは最新リリースの全アセットを参照するため、**更新していないワールドの ZIP も含めて最新リリースにすべて添付**してください。
 5. **Set as the latest release** にチェックが入っていることを確認し、**Publish release** をクリックします。
 
@@ -70,6 +70,6 @@ gh release create v2026.12.11 .\dist\*.zip --title "Worlds v2026.12.11" --notes 
 2. `.\scripts\build-zips.ps1` を実行して `dist/<新ワールド名>.zip` を生成します。
 3. この `README.md` のダウンロード表に 1 行追加してコミット & `git push` します。
    ```markdown
-   | `<新ワールド名>` | [<新ワールド名>.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/<新ワールド名>.zip) |
+   | <日本語名> | `<新ワールド名>` | [<新ワールド名>.zip](https://github.com/maaasu/AstralRecord-World/releases/latest/download/<新ワールド名>.zip) |
    ```
 4. 上記「2. GitHub Releases で公開する」の手順で、新ワールドを含めた `dist/*.zip` をリリース公開します。
